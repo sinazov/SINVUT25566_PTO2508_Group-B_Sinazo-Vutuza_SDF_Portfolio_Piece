@@ -1,4 +1,4 @@
-Portfolio Piecee — Sinazo Vutuza
+Portfolio Piece — Sinazo Vutuza
 
 This project is a clean, responsive resume website built using HTML and Tailwind CSS. It presents the profile, skills, proficiency levels, projects, and education history in a structured layout that works across all screen sizes.
 
@@ -24,9 +24,17 @@ A collection of skill tags highlighting areas such as UI design, version control
 
 A grid layout showcases four projects, each with a brief description, technology stack, and responsibilities. Includes external links for live project demos where available.
 
-5. Education
+5. Education & Experience
 
 A section outlining the academic background. Each qualification is presented as a card with dates, institution, and key learning outcomes.
+
+6. Contact
+
+A section with contact details at the bottom of the page, inlcudes a github link,phone number & email address.
+
+Link to presentation:
+
+https://drive.google.com/file/d/1RK-DcrGNd--CZUoyifJJV4-qsbZ5qIeA/view?usp=drivesdk
 
 ###Technologies Used
 
@@ -36,4 +44,4 @@ Tailwind CSS (via CDN) for styling
 
 Responsive design principles for mobile and desktop layouts
 
-The website does not rely on JavaScript frameworks. The goal was clarity, speed, and showcasing Tailwind-driven UI structure.
+The goal was clarity, speed, and showcasing Tailwind-driven UI structure.
